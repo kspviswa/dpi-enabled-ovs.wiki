@@ -1,6 +1,6 @@
-Welcome to the dpi-enabled-ovs wiki!
+#Welcome to the dpi-enabled-ovs wiki!
 
 Navigate yourselves :-)
 
-(i) Environment setup
-(ii) High-level design
+1. [Environment set-up](https://github.com/kspviswa/dpi-enabled-ovs/wiki/Environment-Set-up)
+2. High-level design
