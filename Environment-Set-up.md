@@ -33,3 +33,6 @@ Ubuntu Server will host another end-user VM namely puppy linux 5.5.
 `ovs-vsctl add-port mybridge vport1 -- add-port mybridge vport2`
 
 Now, start VirtualBox inside this VM and load puppy linux with `vport1` as `bridged adapter`. You can configure another VM  for `vport2` if your machine still alive. That's it, now start **sniffing** or **snorting** `vport1`.
+
+8. Adding default hardware-flow in ovs
+`ovs-ofctl add-flow action=NORMAL`
